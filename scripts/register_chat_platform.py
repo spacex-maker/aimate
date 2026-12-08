@@ -143,8 +143,10 @@ def main() -> int:
             "clientName": "AIMATEX Chat",
             "redirectUris": (
                 "https://chat.aimatex.com/oauth/callback,"
+                "https://agent.aimatex.com/oauth/callback,"
                 "http://127.0.0.1:5173/oauth/callback,"
-                "http://localhost:5173/oauth/callback"
+                "http://localhost:5173/oauth/callback,"
+                "http://127.0.0.1:19299/oauth/callback"
             ),
             "homeUrl": "https://chat.aimatex.com",
             "adminLoginUrl": "https://chat-admin.aimatex.com",
@@ -178,8 +180,10 @@ def main() -> int:
         "AIMATEX_OIDC_REDIRECT_URI": "https://chat.aimatex.com/oauth/callback",
         "AIMATEX_OIDC_REDIRECT_URIS": (
             "https://chat.aimatex.com/oauth/callback,"
+            "https://agent.aimatex.com/oauth/callback,"
             "http://127.0.0.1:5173/oauth/callback,"
-            "http://localhost:5173/oauth/callback"
+            "http://localhost:5173/oauth/callback,"
+            "http://127.0.0.1:19299/oauth/callback"
         ),
         "AIMATEX_CLIENT_ID": CLIENT_ID,
     }

@@ -65,7 +65,10 @@ export async function beginAimatexLogin(
   const state = randomUrlSafe(24)
   const verifier = randomUrlSafe(48)
   const challenge = await sha256Base64Url(verifier)
-  const redirectUri = config.redirectUri
+  const sameOriginCallback = `${window.location.origin}/oauth/callback`
+  const redirectUri = (config.redirectUris ?? []).includes(sameOriginCallback)
+    ? sameOriginCallback
+    : config.redirectUri
 
   sessionStorage.setItem(SS_STATE, state)
   sessionStorage.setItem(SS_VERIFIER, verifier)

@@ -473,8 +473,10 @@ def main() -> int:
             "AIMATEX_OIDC_REDIRECT_URIS",
             default=(
                 "https://chat.aimatex.com/oauth/callback,"
+                "https://agent.aimatex.com/oauth/callback,"
                 "http://127.0.0.1:5173/oauth/callback,"
-                "http://localhost:5173/oauth/callback"
+                "http://localhost:5173/oauth/callback,"
+                "http://127.0.0.1:19299/oauth/callback"
             ),
         ),
         oidc_scopes=env_get(data, "AIMATEX_OIDC_SCOPES", default="openid profile email membership"),
